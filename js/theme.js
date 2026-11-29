@@ -14,6 +14,28 @@
     // Storage can be unavailable; the system preference still applies.
   }
 
+  // Chrome on these phones paints the page-length background gradient as black
+  // and purple bands (seen on a Galaxy Z Flip7 with One UI 9), so they get a
+  // flat background. Only Chromium reports the model, through an async call.
+  // Keep this above the toggle's early return so every page gets it.
+  var FLAT_BACKGROUND_MODEL_PREFIXES = ['SM-F766'];
+  var userAgentData = navigator.userAgentData;
+
+  if (userAgentData && typeof userAgentData.getHighEntropyValues === 'function') {
+    userAgentData.getHighEntropyValues(['model']).then(function (hints) {
+      var model = hints.model || '';
+      var isAffected = FLAT_BACKGROUND_MODEL_PREFIXES.some(function (prefix) {
+        return model.indexOf(prefix) === 0;
+      });
+
+      if (isAffected) {
+        root.classList.add('flat-page-background');
+      }
+    }).catch(function () {
+      // Without the model the page keeps its default background.
+    });
+  }
+
   var systemPrefersLight = typeof window.matchMedia === 'function'
     ? window.matchMedia('(prefers-color-scheme: light)')
     : { matches: false };
