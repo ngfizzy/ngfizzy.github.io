@@ -44,7 +44,7 @@ Investigating that question led to the discovery of penicillin. Further work by 
 
 An unexpected result became something worth investigating.
 
-That brings me back to AI.
+## Back to AI
 
 We give these systems questions and ask them to find answers. So far, so good. They’re getting increasingly useful at that.
 
