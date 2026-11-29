@@ -6,6 +6,8 @@ description: What happens when AI can spot an unexpected result and decide which
 
 ![A Petri dish with green mould and a clear halo beside a notebook marked “WHY?”.](../../images/monday-check-in-who-asks-the-next-question.webp)
 
+## Understanding gap
+
 The concern about legibility in AI-generated proofs feels familiar to me as a software engineer.
 
 I have the same concern about AI-generated code. As the codebase grows, it can become harder to understand. The time and tokens spent making changes keep climbing.
@@ -18,6 +20,8 @@ My reaction is usually: what in the world happened here? Was there a tsunami?
 
 Getting something to work is useful. Being able to understand it matters when you need to change it.
 
+## The useful tangents
+
 There is a second problem I’ve been thinking about: how we generate new knowledge.
 
 Interesting questions often emerge while we’re searching for an answer. That happens in maths, physics, chemistry and biology. It happens in engineering too.
@@ -25,6 +29,8 @@ Interesting questions often emerge while we’re searching for an answer. That h
 Sometimes, the original question remains unanswered, but the investigation produces knowledge that becomes useful somewhere else.
 
 Other times, something unexpected gives us a new question entirely.
+
+### A canonical example
 
 In 1928, Alexander Fleming was studying bacteria when he noticed that mould had contaminated one of his laboratory dishes.
 
