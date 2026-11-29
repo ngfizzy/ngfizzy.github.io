@@ -210,6 +210,12 @@ if (!themeScript.includes("localStorage.getItem(STORAGE_KEY)")) {
   throw new Error('The theme runtime must restore the saved theme before wiring the toggle.');
 }
 
+// js/theme.js sets this class on affected phones and css/site.css styles it;
+// if the names drift, those phones silently get the broken background back.
+if (!themeScript.includes("'flat-page-background'") || !stylesheet.includes('html.flat-page-background body')) {
+  throw new Error('The flat-background workaround class must match between js/theme.js and css/site.css.');
+}
+
 for (const slug of additionalBlogSlugs) {
   const htmlLabel = `blog/opinion/${slug}.html`;
   const markdownLabel = `blog/opinion/${slug}.md`;

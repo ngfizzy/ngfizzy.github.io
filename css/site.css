@@ -101,6 +101,14 @@ body {
   letter-spacing: 0.01rem;
 }
 
+/*
+ * Set by js/theme.js on phones known to paint the gradient above as black and
+ * purple bands.
+ */
+html.flat-page-background body {
+  background: var(--color-bg);
+}
+
 a {
   color: inherit;
   text-decoration: none;
