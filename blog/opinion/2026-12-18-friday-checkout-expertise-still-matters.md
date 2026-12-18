@@ -74,6 +74,8 @@ The same engineering practices that give us the confidence to delete
 thousands of lines of code from a codebase apply to the systems we build
 around agents.
 
+## Knowing where to look
+
 And this brings me back to something I still believe: expertise matters.
 
 When you're vibe coding, it's easy to keep prompting away, hoping the next
