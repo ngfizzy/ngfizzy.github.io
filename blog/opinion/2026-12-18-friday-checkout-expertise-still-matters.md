@@ -84,6 +84,10 @@ prompt will fix the problem.
 When you've spent years as a software engineer, you know where to look. You
 know what to look for. You know the words to use.
 
+I’m speaking specifically about software engineering because that’s what I do. But this applies to anything you’re good at.
+
+A mathematician prompts an AI to solve a maths problem differently than a plumber would. And for a plumbing problem, it’s the other way around.
+
 You hold the tool differently.
 
 And that’s Friday Checkout, see you next week.
