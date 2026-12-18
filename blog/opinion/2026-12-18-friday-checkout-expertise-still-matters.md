@@ -4,6 +4,8 @@ date: 2026-12-18
 description: What I learned from deleting tools and instructions from my coding-agent workflow.
 ---
 
+![A sculptor uses a mallet and chisel to shape a curve in a block of stone.](../../images/friday-checkout-expertise-still-matters.webp)
+
 I did a little exercise this week.
 
 For a while now, I've been asking Codex why some of my tasks were taking so
