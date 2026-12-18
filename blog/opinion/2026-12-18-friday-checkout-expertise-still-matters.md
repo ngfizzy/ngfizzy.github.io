@@ -74,7 +74,7 @@ The same engineering practices that give us the confidence to delete
 thousands of lines of code from a codebase apply to the systems we build
 around agents.
 
-## Knowing where to look
+## Finally: Knowing where to look
 
 And this brings me back to something I still believe: expertise matters.
 
@@ -85,3 +85,5 @@ When you've spent years as a software engineer, you know where to look. You
 know what to look for. You know the words to use.
 
 You hold the tool differently.
+
+And that’s Friday Checkout, see you next week.
