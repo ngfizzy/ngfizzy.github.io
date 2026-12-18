@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <script defer src="https://cloud.umami.is/script.js" data-website-id="25e5abc4-591f-470b-8c81-c0cb05ffc38a" data-domains="ngfizzy.github.io"></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="What I learned from deleting tools and instructions from my coding-agent workflow.">
+    <title>Friday Checkout: Expertise still matters — Olufisayo Bamidele</title>
+    <link rel="stylesheet" href="../../css/site.css">
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem('ngfizzy-theme');
+
+          if (stored === 'light' || stored === 'dark') {
+            document.documentElement.dataset.theme = stored;
+          }
+        } catch (error) {
+          // Storage can be unavailable; the system preference still applies.
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="site-header-inner">
+        <a class="wordmark" href="../../" aria-label="Olufisayo Bamidele home">Olufisayo Bamidele</a>
+        <nav aria-label="Primary navigation">
+          <a class="pill" href="../">Writing</a>
+          <a class="pill" href="../../#work">Work</a>
+          <a class="pill" href="../../#contact">Contact</a>
+          <button class="pill theme-toggle" type="button" data-theme-toggle aria-label="Switch to light theme">
+            <span class="theme-toggle-icon" aria-hidden="true">☀</span>
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <main class="blog-shell blog-post">
+      <article>
+        <p class="eyebrow"><time datetime="2026-12-18">December 18, 2026</time></p>
+        <h1>Friday Checkout: Expertise still matters</h1>
+        <div class="post-content">
+          <p>I did a little exercise this week.</p>
+          <p>For a while now, I've been asking Codex why some of my tasks were taking so long to complete.</p>
+          <p>This week, I took a closer look at the reasoning traces, failed tool calls and filesystem searches that took minutes because vendor directories such as <code>node_modules</code> were being included in the searches.</p>
+          <p>I then ran a prompt with one overarching instruction:</p>
+          <p><strong>Delete mercilessly!</strong></p>
+          <ul>
+            <li>Delete all unnecessary fallback logic, conflicting instructions and repeated instructions scattered across multiple skills.</li>
+            <li>Look through active threads and identify searches that took more than 1,000 milliseconds.</li>
+            <li>Look for custom tools whose functionality is already built into Codex or Claude and delete them.</li>
+            <li>Look through my temporary directory for one-time scripts that have been called repeatedly or recreated in slightly different ways. Turn them into reusable tools and delete the temporary versions.</li>
+            <li>Look through abandoned worktrees. Raise PRs for work that never landed. For work that already landed, delete the worktrees and any temporary data they left behind.</li>
+          </ul>
+          <p>Since I ran this prompt, I've observed more efficient runs on my tasks.</p>
+          <p>Some of my skills shrunk from 300 lines of instructions to 90. In one tool alone, I observed around 10,000 lines of code being deleted.</p>
+          <p>A few lessons from this exercise:</p>
+          <h2>1. Coding agents are additive by default</h2>
+          <p>Every observed misbehaviour becomes another instruction in <code>AGENTS.md</code> or in a skill. Every refactor or change of mind introduces another layer of indirection or fallback logic.</p>
+          <p>Over time, you accumulate technical debt in the very environment you've built to make your agents more efficient.</p>
+          <p>I think this is one of the biggest weaknesses of coding agents right now, perhaps owing to their generative nature.</p>
+          <h2>2. AI is eating up the harness</h2>
+          <p>A lot of what was deleted from my workflow were tools and instructions I had added to help agents behave the way I wanted.</p>
+          <p>But agents have evolved considerably since 2025. Some of the things I put in place to compensate for their limitations are now getting in their way.</p>
+          <p>It's worth periodically revisiting the assumptions under which you built your agentic workflows.</p>
+          <h2>3. You should have evaluations and tests that allow you to make these kinds of deletions</h2>
+          <p>All my skills had behavioural evaluations, including tool calls where necessary.</p>
+          <p>This allowed Astra to verify that, after the deletions, the agents still behaved as expected.</p>
+          <p>The same engineering practices that give us the confidence to delete thousands of lines of code from a codebase apply to the systems we build around agents.</p>
+          <p>And this brings me back to something I still believe: expertise matters.</p>
+          <p>When you're vibe coding, it's easy to keep prompting away, hoping the next prompt will fix the problem.</p>
+          <p>When you've spent years as a software engineer, you know where to look. You know what to look for. You know the words to use.</p>
+          <p>You hold the tool differently.</p>
+        </div>
+      </article>
+    </main>
+    <script src="../../js/theme.js"></script>
+  </body>
+</html>
