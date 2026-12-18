@@ -74,7 +74,7 @@ The same engineering practices that give us the confidence to delete
 thousands of lines of code from a codebase apply to the systems we build
 around agents.
 
-## Knowing where to look
+## Finally: Knowing where to look
 
 And this brings me back to something I still believe: expertise matters.
 
@@ -84,4 +84,10 @@ prompt will fix the problem.
 When you've spent years as a software engineer, you know where to look. You
 know what to look for. You know the words to use.
 
+I’m speaking specifically about software engineering because that’s what I do. But this applies to anything you’re good at.
+
+A mathematician prompts an AI to solve a maths problem differently than a plumber would. And a DIYer asks for help with a plumbing problem differently than a plumber would.
+
 You hold the tool differently.
+
+And that’s Friday Checkout, see you next week.
